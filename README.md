@@ -5,14 +5,10 @@ built as a full-stack portfolio project on a modern Angular ecosystem: **Nx,
 Angular 22 (signals, zoneless), Native Federation microfrontends, Ionic,
 Capacitor (iOS), Express 5, PostgreSQL** and a multi-level test strategy.
 
----
-
 ## 📸 Preview
-| Home | ЗLeaderbord | Achievements | Settings |
+| Home | Leaderboard | Achievements | Settings |
 | :---: | :---: | :---: | :---: |
 | ![Home](https://github.com/user-attachments/assets/70e61629-b2ee-4ea0-83af-fb3829073f7e) | ![Leaderbord](https://github.com/user-attachments/assets/3209b891-80bf-4136-9e51-c8e3a27f18fc) | ![Achievements](https://github.com/user-attachments/assets/52152c5a-7b5f-43e2-9e03-6c7f7ce41a59) | ![Settings](https://github.com/user-attachments/assets/b977cac8-81f7-42f7-a590-f1a80bb7f03e) |
-
-
 
 > **Project status: Phase 14b, sound, haptics and motion.**
 > The workspace, CI, the 195-country dataset, the platform-independent quiz
